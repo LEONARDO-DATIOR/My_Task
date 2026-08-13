@@ -1,0 +1,83 @@
+# =================u00ad====================
+# Angular / Node.js
+# =========================================
+/node_modules/
+/dist/
+/out-tsc/
+/tmp/
+/.angular/cache/
+/coverage/
+.angular/
+*.tsbuildinfo
+
+# Logs e Debug de Pacotes
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# =========================================
+# .NET / C# / Visual Studio
+# =========================================
+# Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+bld/
+[Oo]bj/
+[Oo]ut/
+bin/
+obj/
+
+# Visual Studio files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.vshistory/
+.vs/
+
+# NuGet e pacotes
+*.nuget.props
+*.nuget.targets
+project.lock.json
+
+# Configurações locais de execução
+**/Properties/launchSettings.json
+*.pubxml
+*.publishsettings
+
+# =========================================
+# PostgreSQL / Banco de Dados
+# =========================================
+# Se você usar volumes locais do Docker para o Postgres no projeto
+*.sql.gz
+data/
+pg_data/
+.postgres/
+
+# =========================================
+# Geral / Ambientes / IDEs
+# =========================================
+# Variáveis de ambiente sensíveis
+.env
+.env.local
+
+# IDEs e Editores
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# Arquivos do Sistema Operacional
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
