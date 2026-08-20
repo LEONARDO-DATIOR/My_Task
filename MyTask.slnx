@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="MyTask.Api/MyTask.Api.csproj" />
+  <Project Path="MyTask.Application/MyTask.Application.csproj" />
+  <Project Path="MyTask.Domain/MyTask.Domain.csproj" />
+  <Project Path="MyTask.Infrastructure/MyTask.Infrastructure.csproj" />
+  <Project Path="MyTask.Tests/MyTask.Tests.csproj" />
+</Solution>
