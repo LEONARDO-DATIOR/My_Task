@@ -1,5 +1,6 @@
 using Microsoft.EntityFrameworkCore;
-using MyTask.Application.UseCases;
+using MyTask.Application.Services;
+using MyTask.Domain.Interfaces.Repositories;
 using MyTask.Domain.Interfaces;
 using MyTask.Infrastructure.Context;
 using MyTask.Infrastructure.Repositories;
@@ -14,9 +15,10 @@ builder.Services.AddDbContext<AppDbContext>(options =>
 
 // 2. Injeção de Dependência da Infraestrutura e Aplicação
 builder.Services.AddScoped<ITarefaRepository, TarefaRepository>();
-builder.Services.AddScoped<IObterTarefasUseCase, ObterTarefasUseCase>();
+builder.Services.AddScoped<ITarefaService, TarefaService>();
+
+builder.Services.AddScoped<ICategoriaService, CategoriaService>();
 builder.Services.AddScoped<ICategoriaRepository, CategoriaRepository>();
-builder.Services.AddScoped<IObterCategoriasUseCase, ObterCategoriasUseCase>();
 
 var app = builder.Build();
 

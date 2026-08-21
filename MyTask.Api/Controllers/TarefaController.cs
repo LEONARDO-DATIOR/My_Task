@@ -1,4 +1,5 @@
 using Microsoft.AspNetCore.Mvc;
+using MyTask.Application.Services;
 
 namespace MyTask.Api.Controllers;
 
@@ -6,17 +7,17 @@ namespace MyTask.Api.Controllers;
 [Route("[controller]")]
 public class TarefasController : ControllerBase
 {
-    private readonly IObterTarefasUseCase _useCase;
+    private readonly ITarefaService _TarefaService;
 
-    public TarefasController(IObterTarefasUseCase useCase)
+    public TarefasController(ITarefaService useCase)
     {
-        _useCase = useCase;
+        _TarefaService = useCase;
     }
 
     [HttpGet]
     public async Task<IActionResult> Get()
     {
-        var jsonResult = await _useCase.ExecutarAsync();
+        var jsonResult = await _TarefaService.ObterTodasAsync();
         return Ok(jsonResult); 
     }
 }

@@ -1,4 +1,5 @@
 using Microsoft.AspNetCore.Mvc;
+using MyTask.Application.Services;
 
 namespace MyTask.Api.Controllers;
 
@@ -6,17 +7,17 @@ namespace MyTask.Api.Controllers;
 [Route("[controller]")]
 public class CategoriasController : ControllerBase
 {
-    private readonly IObterCategoriasUseCase _useCase;
+    private readonly ICategoriaService _categoriaService;
 
-    public CategoriasController(IObterCategoriasUseCase useCase)
+    public CategoriasController(ICategoriaService useCase)
     {
-        _useCase = useCase;
+        _categoriaService = useCase;
     }
 
     [HttpGet]
     public async Task<IActionResult> Get()
     {
-        var jsonResult = await _useCase.ExecutarAsync();
+        var jsonResult = await _categoriaService.ObterTodasAsync();
         return Ok(jsonResult); 
     }
 }
