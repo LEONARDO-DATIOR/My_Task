@@ -14,7 +14,7 @@ public class TarefaRepository : ITarefaRepository
         _context = context;
     }
 
-    public async Task<IEnumerable<Tarefa>> ObterTodosAsync()
+    public async Task<IEnumerable<Tarefa>> ObterTodasAsync()
     {
         // Vai no "banco de dados" buscar a lista
         return await _context.Tarefas.ToListAsync();

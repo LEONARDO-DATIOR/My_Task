@@ -1,5 +1,5 @@
 using Microsoft.EntityFrameworkCore;
-using MyTask.Domain.Interfaces;
+using MyTask.Domain.Interfaces.Repositories;
 using MyTask.Infrastructure.Context;
 
 namespace MyTask.Infrastructure.Repositories;
@@ -13,7 +13,7 @@ public class CategoriaRepository : ICategoriaRepository
         _context = context;
     }
 
-    public async Task<IEnumerable<Categoria>> ObterTodosAsync()
+    public async Task<IEnumerable<Categoria>> ObterTodasAsync()
     {
         // Vai no "banco de dados" buscar a lista
         return await _context.Categorias.ToListAsync();

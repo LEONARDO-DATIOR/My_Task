@@ -4,5 +4,6 @@ namespace MyTask.Domain.Interfaces;
 
 public interface ITarefaRepository
 {
-    Task<IEnumerable<Tarefa>> ObterTodosAsync();
+    Task<IEnumerable<Tarefa>> ObterTodasAsync();
 }
+
